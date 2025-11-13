@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(imagenes/libro\ fondos.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+   background-image: url(imagenes/sunset-1641395_1280.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(216, 0, 0, 0.2);
+    width: 350px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00e8e4;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 5px;
+   
+    background-image: url(imagenes/libro\ fondos.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #ff3f25;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input#passwordOutput {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+}
+
+button:hover{
+    transform: scaleX(1.1);
+}
+
+input:hover{
+    transform: scaleX(1.05);
+}
